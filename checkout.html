@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · moodloop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="checkout">
+<main>
+<div class="toran" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="page-title"><ol class="steps"><li>Bag</li><li aria-current=step>Details</li><li>Done</li></ol><h1>check<em>out.</em></h1><p class="muted">Demo store: no real order or payment.</p></div>
+  <div class="two" id="checkout">
+    <form class="box form" id="order">
+      <label class="span">Full name<input class="field" required autocomplete="name"></label>
+      <label>Email<input class="field" type="email" required autocomplete="email"></label>
+      <label>Phone<input class="field" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel"></label>
+      <label class="span">Address<input class="field" required autocomplete="street-address"></label>
+      <label>City<input class="field" required autocomplete="address-level2"></label>
+      <label>PIN code<input class="field" required inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code"></label>
+      <label class="span">Payment<select class="field"><option>Cash on delivery</option><option>UPI on delivery</option></select></label>
+      <button class="btn lime span">Place order</button>
+    </form>
+    <div class="box" id="sum"></div>
+  </div>
+</div>
+</main>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

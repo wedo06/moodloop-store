@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · moodloop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-page="shop">
+<main>
+<div class="toran" aria-hidden="true"></div>
+<div class="wrap">
+  <div class="page-title"><h1>the <em>shop.</em></h1><p class="muted" id="count"></p></div>
+  <div class="filters"><div class="row" id="chips"></div>
+    <input class="field push" id="search" type="search" placeholder="Search…" aria-label="Search products">
+    <select class="field" id="sort" aria-label="Sort"><option value="new">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+  </div>
+  <div class="grid" id="products"></div>
+</div>
+</main>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
